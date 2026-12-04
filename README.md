@@ -9,7 +9,7 @@ This repository contains my practice solutions for data structures and algorithm
 ## Languages Used
 
 * Python
-* SQL*
+* SQL
 
 ## Folder Structure
 
