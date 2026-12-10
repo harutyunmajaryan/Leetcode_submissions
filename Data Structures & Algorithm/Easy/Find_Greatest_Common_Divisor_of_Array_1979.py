@@ -5,6 +5,10 @@ class Solution(object):
         :rtype: int
         """
 
+        """
+        find the common divisior of maximum and minimum, so first we check if max is divisible by min, if no then we need to find the the minimum divisor of both
+        """
+
         min_val = min(nums)
         max_val = max(nums)
 
