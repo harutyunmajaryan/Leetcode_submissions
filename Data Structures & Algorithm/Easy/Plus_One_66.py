@@ -5,6 +5,11 @@ class Solution(object):
         :rtype: List[int]
         """
 
+        """
+        So we are given an array called digits what we need to do is to loop through all this digits and append to string. Then we convert this string into int type and increment by one, so if the number is 123 
+        it becomes 124. Then we convert into string again and append all these digits into a new array as type int
+        """
+
         integer_string = ""
         for num in digits:
             integer_string += str(num)     #"123"
