@@ -5,6 +5,9 @@ class Solution(object):
         :rtype: bool
         """
 
+        """
+        """
+
         n = str(n)
         digitSum = 0
         squareSum = 0
