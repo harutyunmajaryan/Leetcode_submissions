@@ -4,6 +4,14 @@ class Solution(object):
         :type s: str
         :rtype: int
         """
+
+        """
+        So we find the frquency of each string and store in hashmao with their keys and values. 
+        Then we loop in values and ignre the keys now. Store odds in odd_array and evens in even_array
+        In order to maximise the output where the answer is freq(odd) - freq(even),
+        it means we should take the odd as maximum and even as minimum.
+        Finally, return the subtraction of odd - max.
+        """
         char_map = {}
 
         for char in s:
