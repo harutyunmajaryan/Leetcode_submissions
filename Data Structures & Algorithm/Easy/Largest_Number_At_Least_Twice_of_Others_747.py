@@ -4,6 +4,14 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
+
+        """
+        Firstly, we take the maximum number and set status to False, then we loop through the numbers, if we reache the maximum we just pass, otherwise if the num * 2 <= max_number which
+        shows that the max_number is twice as big as the number we set the status to True. But whenever we find a number that is not as twice less as the maximum we set the status to False
+        and then break the loop.
+        Finally, we check if the status is True we return the index of maximum number, otherwise return -1
+        """
+        
         max_number = max(nums)
         status = False
 
