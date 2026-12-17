@@ -4,9 +4,19 @@ class Solution(object):
         :type n: int
         :rtype: bool
         """
+
+        """
+           first of all check if the lenngt of the new string is 9 if not or there is a 0 in string then return false
+           Next, iteratere numbers from 1 to 9, including 9, and check if the number is in the string and its not duplicate
+           set the status to True, otherwis eif there is no number from 1 to 9 that is inside the string or it contains duplicates
+           set the status to False and break immidietly.
+           return status at the end
+        """
+
+
         string = ""
         string += str(n) + str(2*n) + str(3*n)
-        
+
         freq_map = {}
         status = False
 
