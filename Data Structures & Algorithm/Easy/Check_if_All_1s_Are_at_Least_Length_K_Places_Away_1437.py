@@ -6,6 +6,13 @@ class Solution(object):
         :rtype: bool
         """
 
+        """
+        So we iterate index and number inside the array called nums, and we take the tuple of the number and index together if and only if the number is 1 and not 0. 
+        Thus, we will end up having an array called array in which are stored those tupils. Then we iterate again and check if the difference of indevies at i and i + 1 are at least 2,
+        which means if the difference is >= 2 then set hte status to True, otherwise set to False and braek immidietly.
+        return status at the end
+        """
+
         array = []
         for index, binary in enumerate(nums, start = 0):
             if binary == 1:
