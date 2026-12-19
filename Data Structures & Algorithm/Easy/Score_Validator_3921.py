@@ -8,7 +8,7 @@ class Solution(object):
           All you need to do, is to follow the event constraints and either add values to score or counter based on the rules on Leetcode
           if you reach somewhere where counter is 10 you can imidietly process the array, or break.
           Otherwise, just continue doing the operations until you reach the end of the array.
-          Finally, return score and counter as an array.
+          Finally, return the score and counter as an array.
         """
 
         score = 0
