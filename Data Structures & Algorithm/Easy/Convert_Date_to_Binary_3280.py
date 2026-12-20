@@ -4,6 +4,11 @@ class Solution(object):
         :type date: str
         :rtype: str
         """
+        """
+        we take the year from indecies 0 to 4, exlusing 4 and convert into binary by the build-in function, called format.
+        Then we take the month and day and convert into binary in the same way.
+        we return the same format as binary, so year-month-day as binary-binaary-binary
+        """
 
         year = format(int(date[0:4]), "b")
 
