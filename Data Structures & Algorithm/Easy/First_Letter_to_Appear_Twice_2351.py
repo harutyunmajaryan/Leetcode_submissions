@@ -5,6 +5,11 @@ class Solution(object):
         :rtype: str
         """
 
+        """
+        So, we find the frequencies of each number appearing int he string, then we create a map with values which are the numbers and key which are the number of occurancies in the string.
+        Then we return first number that occurs exactly 2 times.
+        """
+
         char_map = {}
 
         letter = ""
