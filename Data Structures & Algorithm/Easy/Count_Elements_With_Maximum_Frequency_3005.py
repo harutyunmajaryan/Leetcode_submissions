@@ -4,6 +4,11 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
+        
+        """
+        Create a map/set of all numbers, take the maximum number and find the duplicates. After finding a duplicate, incremenet the total.
+        Return the total
+        """
 
         freq_map = {}
         for num in nums:
