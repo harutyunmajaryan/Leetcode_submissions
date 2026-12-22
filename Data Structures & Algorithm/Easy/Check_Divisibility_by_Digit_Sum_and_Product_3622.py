@@ -5,6 +5,11 @@ class Solution(object):
         :rtype: bool
         """
 
+        """
+        Go through the number, calculate the sum of all digits, and calculate the product of all digits. 
+        Finally, if the sum of total and product is divisible by the total number of characters, then return True, otherwise False
+        """
+
         total = 0
         product = 1
 
