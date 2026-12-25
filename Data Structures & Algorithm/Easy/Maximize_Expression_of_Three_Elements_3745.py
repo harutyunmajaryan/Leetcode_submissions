@@ -7,7 +7,7 @@ class Solution(object):
 
         """
         In order to maximize the score of 3 distinct values, it is important to pick 2 maxmimum values and add them, then subtract the minimum from the sum. 
-        This preserves the constraint of (a + b - c)
+        This preserves the constraint of (a + b - c).
         """
 
         max1 = max(nums)
