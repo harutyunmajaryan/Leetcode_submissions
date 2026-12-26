@@ -4,6 +4,13 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
+        
+        """
+        Increase the length of the first array and decrease the length fo the secodn array per iteration. Find the sum of these two array,
+        then subtract second sum from the first sum and check if the difference is divisble by 2, meaning it is even. 
+        If it is even, increase the counter by 1.
+        return total counter
+        """
 
 
         counter = 0 
