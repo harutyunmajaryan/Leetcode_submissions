@@ -14,13 +14,13 @@ class Solution(object):
         return None([]) if the value is not in the binary search tree.
         """
 
-        head = root
-        while head is not None:
-            if val == head.val:
-                return head
-            elif val < head.val:
-                head = head.left
-            elif val > head.val:
-                head = head.right
+        head = root                      #head is the root
+        while head is not None:          #while head has children
+            if val == head.val:          #if the value equals to the value of the root 
+                return head              #then return the root
+            elif val < head.val:         #otherwise, if the val is less than the value of the root
+                head = head.left         #make the left child a new root
+            elif val > head.val:         #otherwise, if the val is greater than the value of the root,
+                head = head.right        #make the right child a new root
 
-        return None
+        return None                      #if we could not find the target in BST, return None which is []
