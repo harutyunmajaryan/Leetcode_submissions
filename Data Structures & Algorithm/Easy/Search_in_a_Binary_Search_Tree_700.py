@@ -5,6 +5,7 @@ class Solution(object):
         :type val: int
         :rtype: Optional[TreeNode]
         """
+        
         """
         We start from the head or root and check if the val is equal to root.val then we return the whole tree starting from that root.
         Otherwise, we check if the value is less thant he root value we pick the left child of the root and make that child a new root.
