@@ -4,6 +4,10 @@ class Solution(object):
         :type address: str
         :rtype: str
         """
+ 
+        """
+          Wherever you see dot in the string, just replace with [.]
+        """
 
         new_IP = ""
         for char in address:
