@@ -4,6 +4,12 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
+        
+        """
+        You need to return an array of squared number, in ascending order.
+        So you create a new empty array,then loop through all the numbers in nums, square them and add to the new empty array.
+        Return sorted array, in asecnding order: from smallest to largest.
+        """
 
         squared_nums = []
         for num in nums:
