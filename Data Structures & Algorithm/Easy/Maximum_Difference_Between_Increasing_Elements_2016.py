@@ -14,7 +14,7 @@ class Solution(object):
 
         best_diff = -1
         diff = -1
-        for i in range(0, len(nums) - 1, 1):
+        for i in range(0, len(nums) - 1, 1):     #Brute-force
             for j in range(i + 1, len(nums), 1):
                 if nums[i] < nums[j]:
                     diff = nums[j] - nums[i]
