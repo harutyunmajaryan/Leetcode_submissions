@@ -5,6 +5,13 @@ class Solution(object):
         :rtype: int
         """
 
+        """
+        Use brute-force technique to iterate numbers from i to the end, by shifting positions by 1 to the right for each iteration.
+        Check if there is an increasing order, find the difference and comapre with best_diff.
+        If it is bigger than best difference then make it the new biggest difference.
+        Return the highest difference.
+        """
+
         best_diff = -1
         diff = -1
         for i in range(0, len(nums) - 1, 1):
