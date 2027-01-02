@@ -6,6 +6,11 @@ class Solution(object):
         :rtype: int
         """
 
+	"""
+	THIS IS NOT COMPLETE DUE TO ITS RUN TIME.
+	The algorithm works perfectly, however for large inputs, it throws time limit exceeded error
+	"""
+
         first_half = None
         second_half = None
 
