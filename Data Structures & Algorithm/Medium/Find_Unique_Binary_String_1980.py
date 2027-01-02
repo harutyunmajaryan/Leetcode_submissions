@@ -1,5 +1,10 @@
 class Solution:
     def findDifferentBinaryString(self, nums: list[str]) -> str:
+
+        """
+        Find unique binary string that does not exist in the array.
+        return the unique binary substring.
+        """
        
         length = len(nums[0])
         empty = ""
